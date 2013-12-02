@@ -1,1 +1,1 @@
-We have some [user stories here](User-stories).
+We have some [user stories here](./User-stories).
