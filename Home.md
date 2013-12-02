@@ -1,1 +1,1 @@
-Welcome to the wp-cc-plugin wiki!
+We have some [user stories here](User-stories).
